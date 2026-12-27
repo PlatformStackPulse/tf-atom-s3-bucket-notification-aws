@@ -53,7 +53,7 @@ Configures S3 event notifications to trigger Lambda functions, SQS queues, or SN
 
 ```hcl
 module "bucket_notification" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-notification-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-notification-aws.git?ref=v1.1.0"
 
   context   = module.this.context
   bucket_id = module.bucket.bucket_id
